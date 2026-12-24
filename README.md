@@ -1,4 +1,5 @@
 # Manufacturing Production & Quality Analytics
+![manufacturing project](manufacturing_ETL_SDP_1/Dashboard/Manufacturing_Analytics_Infographic_Dashboard.png)
 ### End-to-End Data Engineering Project
 
 ##  Project Overview

@@ -42,7 +42,7 @@ The project uses four CSV files:
 | machine_downtime.csv | Machine downtime information |
 
 ##  Project Architecture
-![Architecture](images/Architecture.png)
+![Architecture](manufacturing_ETL_SDP_1/images/Architecture.png)
 
 
 ### 1. Bronze Layer – Raw Data Ingestion
@@ -74,7 +74,7 @@ Created four analytical tables:
 
 ##  Data Pipeline Workflow
 
-![Data Pipeline Workflow](manufacturing_ETL_SDP/images/manufacturing_ETL_pipeline.png)
+![Data Pipeline Workflow](manufacturing_ETL_SDP_1/images/manufacturing_ETL_pipeline.png)
 
 **CSV Files → Bronze → Silver → Gold → Lakeflow SDP → Databricks Workflows → AI/BI Dashboard**
 

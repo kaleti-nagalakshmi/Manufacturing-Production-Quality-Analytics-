@@ -42,7 +42,7 @@ The project uses four CSV files:
 | machine_downtime.csv | Machine downtime information |
 
 ##  Project Architecture
-![Architecture](manufacturing_ETL_SDP_1/images/Architecture.png)
+![Architecture](manufacturing_ETL_SDP_1/manufacturing_ETL_SDP_1/images/Architecture.png)
 
 
 ### 1. Bronze Layer – Raw Data Ingestion
@@ -98,6 +98,8 @@ The project focuses on the following manufacturing metrics:
 ##  Dashboard
 
 The manufacturing analytics dashboard is organized into three reporting pages.
+# Manufacturing ETL Project
+
 
 ### Page 1: Production Overview
 - Total production output
@@ -105,12 +107,18 @@ The manufacturing analytics dashboard is organized into three reporting pages.
 - Factory-wise production
 - Product category-wise production
 - Daily production trends
+- 
+### 1. Production Overview
+![Production Overview](manufacturing_ETL_SDP_1/Dashboard/Production_overview.png)
 
 ### Page 2: Machine Performance
 - Machine-wise production output
 - Machine performance percentage
 - Total downtime
 - Machine performance comparison
+- 
+### 2. Machine Performance
+![Machine Performance](manufacturing_ETL_SDP_1/Dashboard/Machine_performance.png)
 
 ### Page 3: Quality & Downtime
 - Total inspected units
@@ -120,6 +128,9 @@ The manufacturing analytics dashboard is organized into three reporting pages.
 - Defect type distribution
 - Downtime by reason
 - Machine-wise downtime
+- 
+### 3. Quality and Downtime Analysis
+![Quality and Downtime Analysis](manufacturing_ETL_SDP_1/Dashboard/Quality_and_downtime_Analysis.png)
 
 ### Dashboard Filters
 - Production Date
